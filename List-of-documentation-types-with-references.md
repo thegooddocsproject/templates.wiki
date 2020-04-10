@@ -10,6 +10,10 @@
 
 * Application installation documentation (desktop, server, browser extension)
 
+* Application developers' guide (development processes, build, test, integration)
+
+* Application overview (The application's home page and elevator pitch)
+
 * Application user guide (desktop, server, browser extension)
 
 * Bug reporting template
@@ -18,13 +22,15 @@
 
 * Conceptual overview (what do you need to know about the ecosystem to make sense of this documentation?)
 
-* Contributors' guide
+* Contributors' guide (the different ways you can contribute to this project, and how to start contributing.)
 
-* Documentation contributors' guide
+* Getting started guide (quickstart "hello world" - short, explicit instructions to show simplest use)
 
-* Getting started guide (short, explicit instructions to show simplest use)
+* Glossary / Term Definition / Acronym List 
 
 * Governance documentation (how to participate in a project, separate from contributing)
+
+* How-to (how to action a specific goal or action. See https://schema.org/HowTo )
 
 * Installation instructions (library)
 
@@ -34,9 +40,13 @@
 
 * README 
 
-* Style guide (for code or documentation)
+* Release note
 
-* Tutorial (project-length instructions on how to accomplish typical tasks)
+* Style guide (for code)
+
+* Style guide (for documentation)
+
+* Tutorial (project-length instructions on how to learn a concept related to a typical tasks)
 
 
 
