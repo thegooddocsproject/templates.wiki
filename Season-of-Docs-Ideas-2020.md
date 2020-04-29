@@ -1,21 +1,43 @@
-Here are possible [GoodDocsProject](https://thegooddocsproject.dev/) tasks for a senior technical writer to tackle under the banner of the Google's [Season of Docs](https://developers.google.com/season-of-docs) program.
+Here we collate possible [GoodDocsProject](https://thegooddocsproject.dev/) tasks for a senior technical writer to tackle under the banner of the Google's [Season of Docs](https://developers.google.com/season-of-docs) program.
 
-We wish to prioritise quality over quantity.
+* We wish to prioritise quality over quantity.
+* We want more than best practices; we need to justify why - linking back to thought leaders and research.
+* The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into TheGoodDocsProject.
 
-We want more than best practices; we need to justify why - linking back to thought leaders and research.
+# Background on TheGoodDocsProject
 
-The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into TheGoodDocsProject.
+We aim to create “best practice templates and writing instructions for documenting open source software”.
 
-# Create a template for doc templates
+Our project is a spin-off from a Season of Docs project in 2019. We were looking for best practice writing templates and were surprised when we couldn't find an authoritative source.
+
+We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), which I'd consider a starting point - a straw man, which we know can be improved.
+
+## Keystone project
+
+We feel that we are creating a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. Git is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
+TheGoodDocsProject aims to become a keystone project, one which empowers open source ecosystem to create great documentation.
+
+# Ideas
+
+## Create a template for doc templates
+
 What should be included in each template?
 
-# Create doc templates
+## Create doc templates
+
 This is our key focus - to create writing templates for key open source doc types. A task would be to tackle a subset of the templates required. What templates we should create, and what is in the templates is up for debate. This may involve improving existing templates, incorporating feedback collected but not processed, or creating new templates.
 
-# Develop a Docs Audit Checklist
+## Develop a Docs Audit Checklist
 What checklist should be in place to ensure that a doc addresses quality criteria? This would extend to defining quality criteria.
 
-# Information architecture guide
+## Information architecture guide
 How should a project set up their information architecture, and associated long term maintenance processes?
 
-# More ...
+## More ideas ...
+
+# Further resources
+
+Here we have collected some background reading and links to blogs, an brain dumps of ideas we have collated to date.
+
+* 
+
