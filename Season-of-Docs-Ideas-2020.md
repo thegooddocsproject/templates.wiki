@@ -1,8 +1,4 @@
-Here we collate possible [GoodDocsProject](https://thegooddocsproject.dev/) tasks for a senior technical writer to tackle under the banner of the Google's [Season of Docs](https://developers.google.com/season-of-docs) program.
-
-* We wish to prioritise quality over quantity.
-* We want more than best practices; we need to justify why - linking back to thought leaders and research.
-* The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into TheGoodDocsProject.
+Here we collate potential [GoodDocsProject](https://thegooddocsproject.dev/) tasks for a senior technical writer to tackle under the banner of the Google's [Season of Docs](https://developers.google.com/season-of-docs) program.
 
 # Background on TheGoodDocsProject
 
@@ -17,7 +13,11 @@ We have put out a first alpha version of [templates](https://github.com/thegoodd
 We feel that we are creating a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. Git is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
 TheGoodDocsProject aims to become a keystone project, one which empowers open source ecosystem to create great documentation.
 
-# Ideas
+# Proposed tasks
+
+* We wish to prioritise quality over quantity.
+* We want more than best practices; we need to justify why - linking back to thought leaders and research.
+* The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into TheGoodDocsProject.
 
 ## Create a template for doc templates
 
@@ -34,6 +34,14 @@ What checklist should be in place to ensure that a doc addresses quality criteri
 How should a project set up their information architecture, and associated long term maintenance processes?
 
 ## More ideas ...
+
+# People keen to take part
+
+Here we list people who wish to be involved in Season of Docs - as an admin, mentor, or project contributor. Feel free to reach out to any of us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html).
+
+* **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and admin of Season of Docs 2019, technical writer at Google and open source contributor.
+
+* 
 
 # Further resources
 
