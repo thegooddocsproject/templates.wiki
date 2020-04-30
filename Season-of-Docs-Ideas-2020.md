@@ -35,9 +35,11 @@ How should a project set up their information architecture, and associated long 
 
 ## More ideas ...
 
-# People keen to take part
+# Contacts and interested people
 
 Here we list people who wish to be involved in Season of Docs - as an admin, mentor, or project contributor. Feel free to reach out to any of us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html).
+
+We welcome volunteers. There is a lot of research, writing and community collaboration to cover. Season of Docs will only cover a small portion of this.
 
 * **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and admin of Season of Docs 2019, technical writer at Google and open source contributor.
 
@@ -47,5 +49,11 @@ Here we list people who wish to be involved in Season of Docs - as an admin, men
 
 Here we have collected some background reading and links to blogs, an brain dumps of ideas we have collated to date.
 
-* 
+* [The Good Docs Project webpage](https://thegooddocsproject.dev/).
+* [Lessons from Season of Docs 2019](https://opensource.com/article/20/4/documentation).
+* [A first alpha version of templates](https://github.com/thegooddocsproject/templates). These are a starting point - a straw man, which we know can be improved.
+* [Our issue tracker](https://github.com/thegooddocsproject/templates/issues).
+* [Proposed list of templates that could/should be created](https://github.com/thegooddocsproject/templates/wiki/List-of-documentation-types-with-references).
+* [Raw ideas and links to best practices we have found so far](https://docs.google.com/document/d/1sPaVeFQFEqUs0w0sbvvWz1yW3rZd7Lba2_hNheQG25Y/edit).
+
 
