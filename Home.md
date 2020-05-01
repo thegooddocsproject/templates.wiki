@@ -29,3 +29,5 @@ A collection of tech writing / docs -related resources we came across.
   > A study on Goal-Question-Metric approach to assessing the quality of technical documentation.
 * [GitHub Open Source Survey](https://opensourcesurvey.org/2017/)
   > A survey from 2017 that mentions documentation as the top problem for OSS projects.
+* [API design guidance](https://www.gov.uk/government/collections/api-design-guidance)
+  > A collection of guides and best practice from UK Government Digital Service
