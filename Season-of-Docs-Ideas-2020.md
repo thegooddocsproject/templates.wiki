@@ -6,12 +6,12 @@ We aim to create “best practice templates and writing instructions for documen
 
 Our project is a spin-off from a Season of Docs project in 2019. We were looking for best practice writing templates and were surprised when we couldn't find an authoritative source.
 
-We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), which I'd consider a starting point - a straw man, which we know can be improved.
+We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), which we'd consider a starting point - a straw man, which we know can be improved.
 
 ## Keystone project
 
-We feel that we are creating a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. Git is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
-TheGoodDocsProject aims to become a keystone project, one which empowers open source ecosystem to create great documentation.
+We hope to create a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. [Git](https://git-scm.com/) is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
+TheGoodDocsProject aims to become a keystone project, helping the open source ecosystem flourish by empowering projects to create great documentation.
 
 # Proposed tasks
 
@@ -35,19 +35,27 @@ How should a project set up their information architecture, and associated long 
 
 ## More ideas ...
 
-# Contacts and interested people
+# Get involved
 
-Here we list people who wish to be involved in Season of Docs - as an admin, mentor, or project contributor. Feel free to reach out to any of us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html).
+Specifically for the Season of Docs, we're looking for:
+# Someone who gets involved,
+# Someone humble, who is quick to share credit,
+# Someone curious, who collaborates with others to research and refine ideas,
+# Someone with a cross section of technical writing experience.
 
-We welcome volunteers. There is a lot of research, writing and community collaboration to cover. Season of Docs will only cover a small portion of this.
+We also welcome volunteers. Season of Docs will only cover a small portion of what's required. If our vision excites you, and you have the bandwidth to get involved, then please come join us.
 
-* **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and admin of Season of Docs 2019, technical writer at Google and open source contributor.
+# Contact us
 
-* 
+Feel free to reach out to us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html). You can reach our Season of Docs mentors, (Cameron and Jared) at season-of-docs AT thegooddocsproject.groups.io.
+
+* **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and admin of Season of Docs 2019, technical writer at Google, and long term open source contributor.
+
+* **Jared Morgan [Admin and Mentor]**: Co-founder of TheGoodDocsProject, co-host of the [Write the Docs Podcast](https://podcast.writethedocs.org/), co-author of our alpha version of templates, and technical writer at Squiz.
 
 # Further resources
 
-Here we have collected some background reading and links to blogs, an brain dumps of ideas we have collated to date.
+Here we have collected some background reading and links to blogs, and brain dumps of ideas we have collated to date.
 
 * [The Good Docs Project webpage](https://thegooddocsproject.dev/).
 * [Lessons from Season of Docs 2019](https://opensource.com/article/20/4/documentation).
