@@ -1,14 +1,12 @@
 Here we collate potential [GoodDocsProject](https://thegooddocsproject.dev/) tasks for a senior technical writer to tackle under the banner of the Google's [Season of Docs](https://developers.google.com/season-of-docs) program.
 
-# Background on TheGoodDocsProject
+# Background
 
 We aim to create “best practice templates and writing instructions for documenting open source software”.
 
-Our project is a spin-off from a Season of Docs project in 2019. We were looking for best practice writing templates and were surprised when we couldn't find an authoritative source.
+Our project is a spin-off from a [2019 Season of Docs project](http://cameronshorter.blogspot.com/2020/03/insights-from-mixing-writers-with-open.html). We were looking for best practice writing templates and were surprised when we couldn't find an authoritative source.
 
 We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), which we'd consider a starting point - a straw man, which we know can be improved.
-
-## Keystone project
 
 We hope to create a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. [Git](https://git-scm.com/) is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
 TheGoodDocsProject aims to become a keystone project, helping the open source ecosystem flourish by empowering projects to create great documentation.
@@ -17,33 +15,45 @@ TheGoodDocsProject aims to become a keystone project, helping the open source ec
 
 * We wish to prioritise quality over quantity.
 * We want more than best practices; we need to justify why - linking back to thought leaders and research.
-* The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into TheGoodDocsProject.
+* The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into templates.
 
-## Create a template for doc templates
+## [task] Doc type templates
 
-What should be included in each template?
+This is our key focus - to create writing templates for key doc types. It should start with identifying common elements which should be in all templates - consider it a template for templates.
 
-## Create doc templates
+For each doc type identified, we will then need to create the document structure, expected headings, along with writer guidance within each section. This should be backed up by reasoning and research, likely in a separate document, which will help the author trust the templates are based on best practices, and know if and when it would be appropriate to deviate from the template.
 
-This is our key focus - to create writing templates for key open source doc types. A task would be to tackle a subset of the templates required. What templates we should create, and what is in the templates is up for debate. This may involve improving existing templates, incorporating feedback collected but not processed, or creating new templates.
+There is a lot of work to cover here. A Season of Docs project would likely cover a subset of these tasks. 
 
-## Develop a Docs Audit Checklist
-What checklist should be in place to ensure that a doc addresses quality criteria? This would extend to defining quality criteria.
+## [task] Information architecture guide
 
-## Information architecture guide
-How should a project set up their information architecture, and associated long term maintenance processes?
+Community developed documentation regularly becomes unstructured and difficult to navigate. This task involves researching, collating and distilling best practice information architecture patterns. It should:
+
+* Help projects structure and then maintain their information,
+* Help projects move existing docs to better architectures.
+
+## [task] Docs audit checklist
+
+Within Season of Docs 2019, we found we needed to start by assessing the status of our current doc baseline. It helps if you can assess quality, currency, completeness and fitness for purpose of a project's documentation set. You can then apply a gap analysis between what you have and what you want to achieve, and direct resources accordingly.
+
+This task is about building a doc audit checklist (or set of checklists). It involves identifying, classifying and cataloguing doc quality criteria. It will involve addressing from multiple perspectives, such as:
+* The target audience(s).
+* Each doc type's purpose.
+* The maturity of the project.
+* The short and long term capacity to write documentation.
 
 ## More ideas ...
+Do you have more ideas? Talk to us about them.
 
 # Get involved
 
-Specifically for the Season of Docs, we're looking for:
-# Someone who gets involved,
-# Someone humble, who is quick to share credit,
-# Someone curious, who collaborates with others to research and refine ideas,
-# Someone with a cross section of technical writing experience.
+We welcome volunteers.  If the possibility of great docs excites you, and you have the bandwidth to help, then please come join us. There is significantly more to cover than can be achieved in one Season of Docs stint.
 
-We also welcome volunteers. Season of Docs will only cover a small portion of what's required. If our vision excites you, and you have the bandwidth to get involved, then please come join us.
+Specifically for the Season of Docs, we're looking for:
+1. Someone who gets involved, (think do-ocracy),
+1. Someone humble, who is quick to share credit,
+1. Someone curious, who collaborates with others to research and refine ideas,
+1. Someone with a cross section of technical writing experience.
 
 # Contact us
 
