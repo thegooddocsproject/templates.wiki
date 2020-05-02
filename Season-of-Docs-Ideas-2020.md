@@ -59,7 +59,7 @@ Beyond volunteering, we might qualify for a sponsor a Season of Docs 2020 writer
 
 Feel free to reach out to us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html). You can reach our Season of Docs mentors, (Cameron and Jared) at season-of-docs AT thegooddocsproject.groups.io.
 
-* **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and admin of Season of Docs 2019, technical writer at Google, and long term open source contributor.
+* **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and a project admin during Season of Docs 2019, technical writer at Google, and long term open source contributor.
 
 * **Jared Morgan [Admin and Mentor]**: Co-founder of TheGoodDocsProject, co-host of the [Write the Docs Podcast](https://podcast.writethedocs.org/), co-author of our alpha version of templates, and technical writer at Squiz.
 
