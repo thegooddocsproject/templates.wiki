@@ -49,7 +49,7 @@ Do you have more ideas? Talk to us about them.
 
 We welcome volunteers.  If the possibility of great docs excites you, and you have the bandwidth to help, then please come join us. There is significantly more to cover than can be achieved in one Season of Docs stint.
 
-Specifically for the Season of Docs, we're looking for:
+Beyond volunteering, we might qualify for a sponsor a Season of Docs 2020 writer. For this, we're looking to select:
 1. Someone who gets involved, (think do-ocracy),
 1. Someone humble, who is quick to share credit,
 1. Someone curious, who collaborates with others to research and refine ideas,
