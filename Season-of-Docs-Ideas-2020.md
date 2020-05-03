@@ -4,9 +4,9 @@ Here we collate potential [GoodDocsProject](https://thegooddocsproject.dev/) tas
 
 We aim to create “best practice templates and writing instructions for documenting open source software”.
 
-Our project is a spin-off from a [2019 Season of Docs project](http://cameronshorter.blogspot.com/2020/03/insights-from-mixing-writers-with-open.html). We were looking for best practice writing templates and were surprised when we couldn't find an authoritative source.
+Our project is a spin-off from a [2019 Season of Docs project](http://cameronshorter.blogspot.com/2020/03/insights-from-mixing-writers-with-open.html). We were looking for best practice writing templates and were surprised to not find an authoritative source.
 
-We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), which we'd consider a starting point - a straw man, which we know can be improved.
+We have put out a first alpha version of [templates](https://github.com/thegooddocsproject/templates), a starting point and straw man, which we know can be improved.
 
 We hope to create a "keystone project", similar in concept to a "keystone species" in zoology. A keystone species has a disproportionate influence on the ecosystem around it. Bees are a keystone species. Without bees, flowers don’t get pollinated, plants don’t reproduce, and animals stave. [Git](https://git-scm.com/) is a keystone project. Many projects would suffer if they didn't have access to git for software version control.
 TheGoodDocsProject aims to become a keystone project, helping the open source ecosystem flourish by empowering projects to create great documentation.
