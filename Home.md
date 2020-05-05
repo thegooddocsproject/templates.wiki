@@ -22,7 +22,7 @@ A collection of tech writing / docs -related resources we came across.
 * [README maturity model](https://github.com/LappleApple/feedmereadmes/blob/master/README-maturity-model.md)
   > A raft proposal based on [Apache Project Maturity Model](https://community.apache.org/apache-way/apache-project-maturity-model.html)
 * [Write The Docs community](https://www.writethedocs.org/)
-  > A place for Documentarians to share information, discuss ideas, and work together to improve the art and science of documentation.
+  > A place for Documentarians to share information, discuss ideas, and work together to improve the art and science of documentation. Check out [their list of resources](https://www.writethedocs.org/topics/).
 * [Technical Communication Metrics: What Should You Track?](https://idratherbewriting.com/2012/03/02/technical-communication-metrics-what-should-you-track/) and [Calculating document quality (QUACK)](https://www.scriptorium.com/2010/05/calculating-document-quality-quack/)
   > Essays on the merits of different metrics.
 * [A Metrics-Based Approach to Technical Documentation Quality](https://ieeexplore.ieee.org/abstract/document/5656407)
