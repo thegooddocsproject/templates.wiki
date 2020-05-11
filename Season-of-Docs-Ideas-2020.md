@@ -50,9 +50,9 @@ Do you have more ideas? Talk to us about them.
 We welcome volunteers.  If the possibility of great docs excites you, and you have the bandwidth to help, then please come join us. There is significantly more to cover than can be achieved in one Season of Docs stint.
 
 Beyond volunteering, for the sponsored 2020 Season of Docs 2020 writer position, we're looking to select:
-1. Someone who has been working for years as a senior technical writer, with a cross section of technical writing experience.
+1. Someone who has been working as a senior technical writer, with a cross section of technical writing experience.
 1. Someone who gets involved, (think do-ocracy).
-1. Someone humble, who inspires others, and is quick to share credit.
+1. Someone humble, who is quick to share credit with the team around them.
 1. Someone curious, who collaborates with others to research and refine ideas.
 
 # Contact us
