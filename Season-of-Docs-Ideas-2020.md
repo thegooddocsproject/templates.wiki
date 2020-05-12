@@ -47,21 +47,21 @@ Do you have more ideas? Talk to us about them.
 
 # Get involved
 
-For the sponsored 2020 Season of Docs 2020 writer position, we're looking to select:
+For the sponsored Season of Docs 2020 writer position, we're looking to select:
 1. Someone who has been working as a senior technical writer, with a cross section of technical writing experience.
 1. Someone who gets involved, (think do-ocracy).
 1. Someone humble, who is quick to share credit with the team around them.
 1. Someone curious, who collaborates with others to research and refine ideas.
 
-* If you just starting in your tech writing career, **and are looking for a paid spot**, then I suggest looking at one of the other Season of Docs projects rather than this one.
+If you just starting in your tech writing career, **and are looking for a paid spot**, then I suggest looking at one of the other Season of Docs projects rather than this one.
 
-** Volunteers welcome **
+### Volunteers welcome
 
-We want to build our depth of senior tech writer experience. Most of us involved contribute in our spare time. If the possibility of great docs excites you, and you think you can help, then please come join us.
+We want to build our depth of senior tech writer experience. Most of us contribute in our spare time. If the possibility of great docs excites you, and you think you can help, then please join us.
 
 If you use our templates in other Season of Docs projects, then please share your experiences and suggested improvements.
 
-We have space for aspiring tech writers, but our capacity to mentor is limited by our access to senior writers.
+We have space for junior and aspiring tech writing volunteers, but our capacity to mentor is limited by our access to senior writers.
 
 # Contact us
 
