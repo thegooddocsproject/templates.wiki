@@ -17,13 +17,17 @@ TheGoodDocsProject aims to become a keystone project, helping the open source ec
 * We want more than best practices; we need to justify why - linking back to thought leaders and research.
 * The tasks will involve a lot of research, reaching out to communities, discussions, and then collating finding back into templates.
 
-## [task] Doc type templates
+## [task] Template for templates
 
-This is our key focus - to create writing templates for key doc types. It should start with identifying common elements which should be in all templates - consider it a template for templates.
+Writing templates for key doc types is our initial focus. This should start with identifying common elements for all templates - consider it a template for templates.
 
-For each doc type identified, we will then need to create the document structure, expected headings, along with writer guidance within each section. This should be backed up by reasoning and research, likely in a separate document, which will help the author trust the templates are based on best practices, and know if and when it would be appropriate to deviate from the template.
+What information and guidance should be captured in each template? What supporting information should be provided in a supporting document? Each template should identify a target audience. It should be backed up by reasoning and research, which will help an author trust the templates are based on best practices, and know if and when it would be appropriate to deviate from the template.
 
-There is a lot of work to cover here. A Season of Docs project would likely cover a subset of these tasks. 
+## [tasks] Doc type templates
+
+There are multiple templates needed for different doc types. We will need to define target audiences, create the document structure, expected headings, along with writer guidance. This should be backed by evidence justifying why the template is best practice.
+
+There is a lot of work to cover here. A Season of Docs project would likely only cover a subset of templates required. 
 
 ## [task] Information architecture guide
 
