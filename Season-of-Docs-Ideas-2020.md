@@ -19,6 +19,8 @@ TheGoodDocsProject aims to become a keystone project, helping the open source ec
 
 ## [task] Template for templates
 
+The best docs typically have had been influenced by multiple stakeholders. This can be partly achieved using templates to collaborate between domains, timeframes, job roles, projects and organisations.
+
 Writing templates for key doc types is our initial focus. This should start with identifying common elements for all templates - consider it a template for templates.
 
 What information and guidance should be captured in each template? What supporting information should be provided in a supporting document? Each template should identify a target audience. It should be backed up by reasoning and research, which will help an author trust the templates are based on best practices, and know if and when it would be appropriate to deviate from the template.
