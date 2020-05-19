@@ -71,7 +71,7 @@ We have space for junior and aspiring tech writing volunteers, but our capacity 
 
 # Contact us
 
-Feel free to reach out to us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html). You can reach our Season of Docs mentors, (Cameron and Jared) at season-of-docs AT thegooddocsproject.groups.io.
+Feel free to reach out to us via our [email list, or directly on slack](https://thegooddocsproject.dev/contact.html), introducing yourself and noting what you'd like to get involved in. You can reach our Season of Docs mentors, (Cameron and Jared) at season-of-docs AT thegooddocsproject.groups.io.
 
 * **Cameron Shorter [Admin and Mentor]**: Co-founder of TheGoodDocsProject, mentor and a project admin during Season of Docs 2019, technical writer at Google, and long term open source contributor.
 
