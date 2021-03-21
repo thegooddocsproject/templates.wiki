@@ -1,7 +1,7 @@
 This page provides links to [SeasonOfDocs](https://developers.google.com/season-of-docs) initiatives for [TheGoodDocsProject](https://thegooddocsproject.dev/).
 
 # 2021
-* The Good Docs Project [Season of Docs 2021 Proposal](https://github.com/thegooddocsproject/templates/wiki/Season-of-Docs-Proposal-2021).
+* The Good Docs Project [Season of Docs 2021 Proposal](https://github.com/thegooddocsproject/templates/wiki/Season-of-Docs-2021-Proposal).
 
 # 2020
 * The Good Docs Project [Season of Docs Ideas 2020](https://github.com/thegooddocsproject/templates/wiki/Season-of-Docs-Ideas-2020).
