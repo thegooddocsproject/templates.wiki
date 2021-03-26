@@ -127,8 +127,12 @@ notes.
 
 #### Potential tech writers
 
-We are looking for a senior technical writer, with a track record
+We are looking for a senior technical writer, with experience
 mentoring others, preferably within open source communities.
+
+We will look for such a person both within our existing community
+and will also consider sourcing from the list and forums
+established by Season of Docs.
 
 ### Measuring Season of Docs success
 
