@@ -1,6 +1,0 @@
-The purpose of this page is to provide an at-a-glance status of community's proposals in the [[https://github.com/thegooddocsproject/request-for-comment][RFC repository]].
-
-| RFC | Summary | Status | Next Steps |
-| 000 | RFC Process | Pre-draft | Alyssa to create an initial draft of this proposal. |
-| 001 | ZenHub for Coordination | Approved | PSC vote passed, ready for implementation planning. |
-| 002 | "Cafe Procope" Blog | Draft/In Discussion | Ryan to formalize a proposal for licensing of content. |
